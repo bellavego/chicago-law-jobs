@@ -1,25 +1,26 @@
 # Chicago Law Jobs
 
-**106 open roles at 38 employers** · updated December 18, 2026
+**107 open roles at 38 employers** · updated December 18, 2026
 
 Every open legal role in Chicago: law firm associates, paralegals, legal assistants and in-house counsel.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morgan and Morgan (23), DLA Piper (8), Barnes and Thornburg (6), Skadden (6), Lewis Brisbois (5), Quintairos Prieto (4), BMO Capital Markets (4), Charles River Associates (4)
+**Most openings right now:** Morgan and Morgan (23), DLA Piper (8), Barnes and Thornburg (6), Skadden (6), BMO Capital Markets (5), Lewis Brisbois (5), Quintairos Prieto (4), Charles River Associates (4)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
-| [Sidley Austin](https://www.bellavego.com/firms/sidley-austin?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Billing Coordinator - Early Career Program - June 2027 Start Date | Chicago | 2027 FT Grad | 2026-12-18 |
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Associate (Litigation - Chicago) | Chicago | 2+ yrs | 2026-12-18 |
-| [Faegre Drinker](https://www.bellavego.com/firms/faegre-drinker?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Trademark Paralegal | Chicago +more | 0-2 yrs | 2026-12-17 |
+| [RSM US](https://www.bellavego.com/firms/rsm-us?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | CQRM Associate, Contract Analyst & Risk Advisor | Chicago | 2+ yrs | 2026-12-17 |
+| [Sidley Austin](https://www.bellavego.com/firms/sidley-austin?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Billing Coordinator - Early Career Program - June 2027 Start Date | Chicago | 2027 FT Grad | 2026-12-17 |
+| [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Lead, US AML Advisory and Emerging Risks | Chicago | 3+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Attorney | Chicago | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Attorney | Chicago | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Attorney - Medical Malpractice | Chicago | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Legal Assistant - IL | Chicago | 0-2 yrs | 2026-12-17 |
-| [RSM US](https://www.bellavego.com/firms/rsm-us?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | CQRM Associate, Contract Analyst & Risk Advisor | Chicago | 2+ yrs | 2026-12-17 |
+| [Faegre Drinker](https://www.bellavego.com/firms/faegre-drinker?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Trademark Paralegal | Chicago +more | 0-2 yrs | 2026-12-16 |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Compliance Analyst - Trade Surveillance | Chicago | 3+ yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Employment Law Attorney | Chicago | 0-2 yrs | 2026-12-16 |
 | [Northern Trust](https://www.bellavego.com/firms/northern-trust?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Legal Counsel, Trust and Advisory | Chicago +more | 10+ yrs | 2026-12-16 |
@@ -34,8 +35,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Emerging Growth & Venture Capital Associate (Chicago) | Chicago | 2+ yrs | 2026-12-12 |
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Compliance Officer (control room) | Chicago | 3+ yrs | 2026-12-12 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Entry-Level Investment Funds Associate (3L Hire) | Chicago | 3L | 2026-12-11 |
-| Smokeball | Attorneys & Paralegals - Looking for a Career Change? | Chicago | 0-2 yrs | 2026-12-11 |
 | Treliant | Sr Research Contract Specialist- US-REMOTE | Chicago - 550 Van Buren | 3+ yrs | 2026-12-11 |
+| Smokeball | Attorneys & Paralegals - Looking for a Career Change? | Chicago | 0-2 yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Transportation Litigation Attorneys | Chicago | 7+ yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Healthcare & Medical Malpractice Litigation Attorneys | Chicago | 7+ yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Labor & Employment Litigation Attorneys | Chicago | 0-2 yrs | 2026-12-11 |
@@ -61,8 +62,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Litigation Paralegal | Chicago | 2+ yrs | 2026-12-04 |
 | [Johnson Law Group](https://www.bellavego.com/firms/johnson-law-group?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Litigation Attorney Personal Injury | Chicago | 0-2 yrs | 2026-12-04 |
 | [Johnson Law Group](https://www.bellavego.com/firms/johnson-law-group?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Litigation Paralegal - Personal Injury | Chicago | 0-2 yrs | 2026-12-04 |
-| [Guggenheim Partners](https://www.bellavego.com/firms/guggenheim-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Private Funds Servicing (Deal Team Support), Senior Associate | Chicago | 3+ yrs | 2026-12-03 |
 | Willkie Farr | Sr. Litigation Paralegal - Chicago | Chicago | 7+ yrs | 2026-12-03 |
+| [Guggenheim Partners](https://www.bellavego.com/firms/guggenheim-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Private Funds Servicing (Deal Team Support), Senior Associate | Chicago | 3+ yrs | 2026-12-02 |
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Legal Counsel - Employment, Benefits and Compensation | Chicago | 7+ yrs | 2026-12-02 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Enablement Manager (General Liability, Presuit) | Chicago | 2+ yrs | 2026-12-01 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Presuit Operations Manager (General Liability) | Chicago | 5+ yrs | 2026-12-01 |
@@ -93,14 +94,14 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Financial Services Litigation Career Attorney - Chicago | Chicago | 3+ yrs | 2026-11-25 |
 | [Major Lindsey and Africa](https://www.bellavego.com/firms/major-lindsey-and-africa?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Interim Privacy Counsel | Chicago | 3+ yrs | 2026-11-24 |
 | [Burr and Forman](https://www.bellavego.com/firms/burr-and-forman?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Staff Attorney | Chicago | 0-2 yrs | 2026-11-23 |
-| [Faegre Drinker](https://www.bellavego.com/firms/faegre-drinker?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Product Liability & Mass Torts Litigation Paralegal | Chicago | 0-2 yrs | 2026-11-21 |
-| [Faegre Drinker](https://www.bellavego.com/firms/faegre-drinker?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Patent Specialist | Chicago +more | 0-2 yrs | 2026-11-20 |
+| [Faegre Drinker](https://www.bellavego.com/firms/faegre-drinker?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Product Liability & Mass Torts Litigation Paralegal | Chicago | 0-2 yrs | 2026-11-20 |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Manager, AML Transformation Delivery & Insights | Chicago | 0-2 yrs | 2026-11-20 |
-| [Northern Trust](https://www.bellavego.com/firms/northern-trust?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Paralegal | Chicago | 3+ yrs | 2026-11-19 |
+| [Faegre Drinker](https://www.bellavego.com/firms/faegre-drinker?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Patent Specialist | Chicago +more | 0-2 yrs | 2026-11-19 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Life Science Patent Prosecution Associate | Chicago | 1+ yr | 2026-11-19 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | IP Specialist - Patent | Chicago | 2+ yrs | 2026-11-19 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Intellectual Property Technical Specialist - Life Sciences | Chicago | None required | 2026-11-19 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Patent Agent - Life Sciences | Chicago | 2+ yrs | 2026-11-19 |
+| [Northern Trust](https://www.bellavego.com/firms/northern-trust?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Paralegal | Chicago | 3+ yrs | 2026-11-19 |
 | [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 2027 1L Summer Associate (Dual Summer) - Chicago | Chicago | 1L | 2026-11-18 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Attorney Talent Acquisition Coordinator | Chicago | New Grad | 2026-11-14 |
 | [Skadden](https://www.bellavego.com/firms/skadden/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Chicago - Real Estate Entry Level Associate | Chicago | 2027 FT Grad | 2026-11-09 |
