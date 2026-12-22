@@ -1,6 +1,6 @@
 # Chicago Law Jobs
 
-**133 open roles at 55 employers** · updated December 21, 2026
+**135 open roles at 57 employers** · updated December 21, 2026
 
 Every open legal role in Chicago: law firm associates, paralegals, legal assistants and in-house counsel.
 
@@ -8,9 +8,9 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Morgan and Morgan (25), DLA Piper (13), Beacon Hill Staffing Group (via Beacon Hill Staffing) (10), Skadden (6), Lewis Brisbois (5), BMO Capital Markets (4), Quintairos Prieto (4), Charles River Associates (4)
 
-**7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
+**8 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
 
@@ -25,6 +25,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | *Members only* | Associate (Litigation - Chicago) | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | *Members only* | Director of Practice Group Performance Management - Litigation | Chicago Business Office | 8+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | *Members only* | Associate Attorney, Midwest | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Conflicts Attorney | Chicago | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [FINRA](https://www.bellavego.com/firms/finra?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Case Administrator, Dispute Resolution | Chicago +more | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/finra-case-administrator-dispute-resolution-8b48ca4?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [RSM US](https://www.bellavego.com/firms/rsm-us?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | CQRM Associate, Contract Analyst & Risk Advisor | Chicago | 1+ yr | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/rsm-us-cqrm-associate-contract-analyst-risk-advisor-d2f7f00?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Sidley Austin](https://www.bellavego.com/firms/sidley-austin?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Billing Coordinator - Early Career Program - June 2027 Start Date | Chicago | 2027 FT Grad | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/sidley-austin-billing-coordinator-early-career-program-june-2027-start-date-c05bf9a?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
@@ -48,6 +49,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Legal Assistant | Chicago | 2+ yrs | 2026-12-15 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-legal-assistant-639be52?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Crowe](https://www.bellavego.com/firms/crowe?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Financial Crime Technology and Consulting Manager | Chicago | 5+ yrs | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/crowe-financial-crime-technology-and-consulting-manager-a71f606?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Litigation Paralegal - Personal Injury (Chicago) | Chicago | 3+ yrs | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-paralegal-personal-injury-chicago-fb88a8b?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Grant Thornton](https://www.bellavego.com/firms/grant-thornton?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Director, Legal Operations | Chicago | 8+ yrs | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/grant-thornton-director-legal-operations-65103bf?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Consultant, Regulatory Affairs | Chicago | 10+ yrs | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/cibc-senior-consultant-regulatory-affairs-9160a42?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Paralegal - Corporate | Chicago +more | 1+ yr | 2026-12-12 | [Apply](https://www.bellavego.com/jobs/dla-piper-paralegal-corporate-c328127?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Emerging Growth & Venture Capital Associate (Chicago) | Chicago | 2+ yrs | 2026-12-12 | [Apply](https://www.bellavego.com/jobs/dla-piper-emerging-growth-venture-capital-associate-chicago-489a027?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
@@ -133,9 +135,9 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Financial Services Litigation Career Attorney - Chicago | Chicago | 3+ yrs | 2026-11-25 | [Apply](https://www.bellavego.com/jobs/troutman-pepper-financial-services-litigation-career-attorney-chicago-d4f1a67?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Major Lindsey and Africa](https://www.bellavego.com/firms/major-lindsey-and-africa?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Interim Privacy Counsel | Chicago | 3+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/major-lindsey-and-africa-interim-privacy-counsel-c9eeadc?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Burr and Forman](https://www.bellavego.com/firms/burr-and-forman?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Staff Attorney | Chicago | 0-2 yrs | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/burr-and-forman-staff-attorney-9832253?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 2027 1L Summer Associate (Dual Summer) - Chicago | Chicago | 1L | 2026-11-21 | [Apply](https://www.bellavego.com/jobs/perkins-coie-2027-1l-summer-associate-dual-summer-chicago-699cbdd?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Attorney Talent Acquisition Coordinator | Chicago | New Grad | 2026-11-21 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-attorney-talent-acquisition-coordinator-5ad106d?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| Cboe | Legal Intern | Chicago | Intern | 2026-11-21 | [Apply](https://www.bellavego.com/jobs/cboe-legal-intern-cb343ba?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 2027 1L Summer Associate (Dual Summer) - Chicago | Chicago | 1L | 2026-11-22 | [Apply](https://www.bellavego.com/jobs/perkins-coie-2027-1l-summer-associate-dual-summer-chicago-699cbdd?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Attorney Talent Acquisition Coordinator | Chicago | New Grad | 2026-11-22 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-attorney-talent-acquisition-coordinator-5ad106d?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Cboe](https://www.bellavego.com/firms/cboe?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Legal Intern | Chicago | Intern | 2026-11-22 | [Apply](https://www.bellavego.com/jobs/cboe-legal-intern-cb343ba?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Skadden](https://www.bellavego.com/firms/skadden/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Chicago - Real Estate Entry Level Associate | Chicago | 2027 FT Grad | 2026-11-09 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-entry-level-associate-9faacbc?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Katten](https://www.bellavego.com/firms/katten/1l-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 2027 1L/2028 2L Summer Associate (Chicago) | Chicago | 1L | 2026-11-09 | [Apply](https://www.bellavego.com/jobs/katten-2027-1l-2028-2l-summer-associate-chicago-ae75597?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Katten](https://www.bellavego.com/firms/katten?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 2028 2L Private Credit Summer Associate (Chicago) | Chicago | 2L | 2026-11-09 | [Apply](https://www.bellavego.com/jobs/katten-2028-2l-private-credit-summer-associate-chicago-1fbfe32?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
@@ -145,7 +147,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 2027 & 2028 Summer Associate - Chicago | Chicago | 2L | 2026-11-01 | [Apply](https://www.bellavego.com/jobs/alston-and-bird-2027-2028-summer-associate-chicago-86e388f?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Chicago - Tax - Mid to Senior Level Associate | Chicago | 2023 FT Grad | 2026-10-22 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-tax-mid-to-senior-level-associate-7ccd748?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | Foley and Lardner | 2L Litigation Summer Associate / Labor & Employment (Summer 2028) | Chicago | 2L | 2026-10-12 | [Apply](https://www.bellavego.com/jobs/foley-and-lardner-2l-litigation-summer-associate-labor-employment-summer-2028-000791f?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| Keller Postman | Litigation Operations Summer Associate 2027 | Chicago +more | 2L | 2026-10-08 | [Apply](https://www.bellavego.com/jobs/keller-postman-litigation-operations-summer-associate-2027-1e22906?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Keller Postman](https://www.bellavego.com/firms/keller-postman?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Litigation Operations Summer Associate 2027 | Chicago +more | 2L | 2026-10-08 | [Apply](https://www.bellavego.com/jobs/keller-postman-litigation-operations-summer-associate-2027-1e22906?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Armstrong Teasdale](https://www.bellavego.com/firms/armstrong-teasdale/1l-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Summer Program - 1L Intellectual Property Summer Associate - Patent Prosecution (Chicago) | Chicago | 1L | 2026-10-05 | [Apply](https://www.bellavego.com/jobs/armstrong-teasdale-summer-program-1l-intellectual-property-summer-associate-patent-prosec-bfaeba3?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Chicago - Real Estate - Junior - Associate | Chicago | 2025 FT Grad | 2026-08-13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-junior-associate-b7a96a8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Chicago - Real Estate - Mid to Senior-Level - Associate or Counsel | Chicago | 2022 FT Grad | 2026-08-13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
@@ -154,7 +156,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -195,6 +197,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [Miami Law Jobs](../../../miami-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs). Spotted a wrong tag? Open an issue.
