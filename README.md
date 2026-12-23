@@ -1,6 +1,6 @@
 # Chicago Law Jobs
 
-**141 open roles at 61 employers** · updated December 22, 2026
+**141 open roles at 61 employers** · updated December 23, 2026
 
 Every open legal role in Chicago: law firm associates, paralegals, legal assistants and in-house counsel.
 
