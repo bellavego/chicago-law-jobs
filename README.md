@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs).
 
@@ -32,20 +32,20 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Director, Labor and Employment Counsel | Chicago | 8+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Sr. Counsel, Commercial (Healthcare & Life Sciences) | Chicago +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Project Finance Associate | Chicago | 4+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Senior Advisor, Supervisory Engagement Management - Regulatory Affairs | Chicago | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Conflicts Attorney | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Mass Tort Litigation Attorney | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Senior Fire Attorney | Chicago +more | 4+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Manager, Global Mobility & Immigration | Chicago +more | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Associate Attorney, Midwest | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Senior Real Estate Associate (High-level Leasing) | Chicago | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Litigation Docket Clerk | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Litigation Legal Coordinator | Chicago | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | US Sanctions Analyst | Chicago | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *Members only* | Assoc General Counsel, Law Leasing | Chicago | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Director, Labor and Employment Counsel | Chicago | 8+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=labor-employment&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Sr. Counsel, Commercial (Healthcare & Life Sciences) | Chicago +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Project Finance Associate | Chicago | 4+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=leveraged-finance-capital-markets&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Senior Advisor, Supervisory Engagement Management - Regulatory Affairs | Chicago | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=regulatory-healthcare-law&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Conflicts Attorney | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Mass Tort Litigation Attorney | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=plaintiff-side-contingency&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Senior Fire Attorney | Chicago +more | 4+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=plaintiff-side-contingency&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Manager, Global Mobility & Immigration | Chicago +more | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=immigration-law&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Associate Attorney, Midwest | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Senior Real Estate Associate (High-level Leasing) | Chicago | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate-law&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Litigation Docket Clerk | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Litigation Legal Coordinator | Chicago | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | US Sanctions Analyst | Chicago | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| *Members only* | Assoc General Counsel, Law Leasing | Chicago | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | Thompson Coburn | Director of Practice Group Performance Management - Litigation | Chicago Business Office | 8+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/thompson-coburn-director-of-practice-group-performance-management-litigation-b671590?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | FINRA | Case Administrator, Dispute Resolution | Chicago +more | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/finra-case-administrator-dispute-resolution-8b48ca4?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [RSM US](https://www.bellavego.com/firms/rsm-us?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | CQRM Associate, Contract Analyst & Risk Advisor | Chicago | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/rsm-us-cqrm-associate-contract-analyst-risk-advisor-d2f7f00?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
