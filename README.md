@@ -2,18 +2,16 @@
 
 Legal roles in Chicago: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**143 open postings from 65 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs)
-
-**4** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) see them now.
+**143 open postings from 65 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs)
 
 Jump to: [Closing soonest](#closing-soonest)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
-| *New* | Director, Labor and Employment Counsel | Chicago, IL | 8+ yrs |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/labor-employment?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *New* | Sr. Counsel, Commercial (Healthcare & Life Sciences) | Chicago, IL +6 | 7+ yrs | $220K-$302K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *New* | Project Finance Associate | Chicago, IL | 4+ yrs | $385K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/leveraged-finance-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
-| *New* | Senior Advisor, Supervisory Engagement Management - Regulatory Affairs | Chicago, IL | 3+ yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/regulatory-healthcare-law?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Riveron](https://www.bellavego.com/firms/riveron?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Director, Labor and Employment Counsel | Chicago, IL | 8+ yrs |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/riveron-director-labor-and-employment-counsel-d8643e9?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Databricks](https://www.bellavego.com/firms/databricks?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Sr. Counsel, Commercial (Healthcare & Life Sciences) | Chicago, IL +6 | 7+ yrs | $220K-$302K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/databricks-sr-counsel-commercial-healthcare-life-sciences-e9ec125?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| [Dechert](https://www.bellavego.com/firms/dechert?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Project Finance Associate | Chicago, IL | 4+ yrs | $385K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/dechert-project-finance-associate-d9ec855?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
+| Northern Trust | Senior Advisor, Supervisory Engagement Management - Regulatory Affairs | Chicago, IL | 3+ yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/northern-trust-senior-advisor-supervisory-engagement-management-regulatory-affairs-d6ea677?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | McDermott Will and Emery | Conflicts Attorney | Chicago, IL | 0-2 yrs (est.) | $142K-$208K | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/mcdermott-will-and-emery-conflicts-attorney-cd2af51?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Mass Tort Litigation Attorney | Chicago, IL | 2+ yrs |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-mass-tort-litigation-attorney-1e624dc?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | Senior Fire Attorney | Chicago, IL +2 | 4+ yrs |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-senior-fire-attorney-78772eb?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) |
@@ -153,7 +151,6 @@ Jump to: [Closing soonest](#closing-soonest)
 
 | Closes | Employer | Open postings |
 |---|---|---|
-| Dec 24, 2026 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 1 |
 | Dec 29, 2026 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 1 |
 | Jan 15, 2027 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 1 |
 | Jan 22, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs) | 1 |
