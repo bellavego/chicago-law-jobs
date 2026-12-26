@@ -5,14 +5,14 @@ Legal roles in Chicago: law firm associates, paralegals, legal assistants and in
 **How to open a role**
 
 1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old.
+2. A role is free for everyone once it is three days old. 1 role on this list is newer than that, so the employer is hidden until the date shown. Members see it now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-trial), card needed, then $17 a month.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**156 open postings from 71 employers on our board** (151 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.search)
+**157 open postings from 72 employers on our board** (152 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.search)
 
 **Employers with the most open roles:** Morgan and Morgan (18), DLA Piper (13), Lewis Brisbois (5), Skadden (5), BMO Capital Markets (4), Charles River Associates (4). 87 postings state pay and 6 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest)
+Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 ## Closing soonest
 
@@ -182,6 +182,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Chicago - Real Estate - Junior - Associate](https://www.bellavego.com/jobs/skadden-chicago-real-estate-junior-associate-b7a96a8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 2+ yrs (est.) | $225K-$235K | Aug 13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-junior-associate-b7a96a8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Chicago - Real Estate - Mid to Senior-Level - Associate or Counsel](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 3+ yrs (est.) | $310K-$455K | Aug 13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [2027 Summer Associate](https://www.bellavego.com/jobs/gordon-rees-2027-summer-associate-cb603ff?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 2L |  | Aug 4 | [Apply](https://www.bellavego.com/jobs/gordon-rees-2027-summer-associate-cb603ff?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
+
+## New in the last 3 days (1)
+
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+
+| Role | Location | Link |
+|---|---|---|
+| Summer Legal Internship | Chicago, IL | [Opens Dec 29](https://www.bellavego.com/internships/2027-summer/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=6685fd6&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 
 ## How to read this list
 
