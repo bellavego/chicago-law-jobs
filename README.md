@@ -5,14 +5,14 @@ Legal roles in Chicago: law firm associates, paralegals, legal assistants and in
 **How to open a role**
 
 1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 1 role on this list is newer than that, so the employer is hidden until the date shown. Members see it now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-trial), card needed, then $17 a month.
+2. A role is free for everyone once it is three days old.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**167 open postings from 76 employers on our board** (162 different jobs; some are posted once per office) · updated December 28, 2026, once a day · [search and filter them](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.search)
+**167 open postings from 76 employers on our board** (162 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.search)
 
-**Employers with the most open roles:** Morgan and Morgan (18), DLA Piper (13), Lewis Brisbois (5), Skadden (5), BMO Capital Markets (4), Charles River Associates (4). 94 postings state pay and 6 state a closing date.
+**Employers with the most open roles:** Morgan and Morgan (18), DLA Piper (13), Lewis Brisbois (5), Skadden (5), BMO Capital Markets (4), Charles River Associates (4). 95 postings state pay and 7 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [Closing soonest](#closing-soonest)
 
 ## Closing soonest
 
@@ -21,6 +21,7 @@ Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#ne
 | Dec 29 | BMO Capital Markets | [Managing Director, Chief Compliance Officer, TOCA](https://www.bellavego.com/jobs/bmo-capital-markets-managing-director-chief-compliance-officer-toca-4c46d15?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
 | Jan 15 | DLA Piper | [2027 Summer Intern - Raja Gaddipati Fellowship](https://www.bellavego.com/jobs/dla-piper-2027-summer-intern-raja-gaddipati-fellowship-0ae6f70?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
 | Jan 22 | BMO Capital Markets | [Senior Legal Counsel - Employment, Benefits and Compensation](https://www.bellavego.com/jobs/bmo-capital-markets-senior-legal-counsel-employment-benefits-and-compensation-612f95b?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
+| Feb 15 | Federal Defender Program, Northern District of Illinois | [Summer Legal Internship](https://www.bellavego.com/jobs/federal-defender-program-northern-distri-summer-legal-internship-6685fd6?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
 | Feb 16 | Katten | [2027 1L/2028 2L Summer Associate (Chicago)](https://www.bellavego.com/jobs/katten-2027-1l-2028-2l-summer-associate-chicago-ae75597?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
 | Feb 25 | BMO Capital Markets | [Lead, US AML Advisory and Emerging Risks](https://www.bellavego.com/jobs/bmo-capital-markets-lead-us-aml-advisory-and-emerging-risks-cf75e61?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
 | Mar 1 | Quinn Emanuel | [2028 Chicago Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-chicago-summer-associate-fe0720d?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.closing) |
@@ -31,6 +32,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
+| Federal Defender Program, Northern District of Illinois | [Summer Legal Internship](https://www.bellavego.com/jobs/federal-defender-program-northern-distri-summer-legal-internship-6685fd6?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) · **closes Feb 15** | Chicago, IL | Summer 2027 | Unpaid | Dec 26 | [Apply](https://www.bellavego.com/jobs/federal-defender-program-northern-distri-summer-legal-internship-6685fd6?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | Stout | [Project Coordinator, Healthcare Forensics and Compliance - Disputes, Claims & Investigations](https://www.bellavego.com/jobs/stout-project-coordinator-healthcare-forensics-and-compliance-disputes-claim-0ad59b8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL +2 | 2+ yrs | $52K-$83K | Dec 23 | [Apply](https://www.bellavego.com/jobs/stout-project-coordinator-healthcare-forensics-and-compliance-disputes-claim-0ad59b8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Cboe](https://www.bellavego.com/firms/cboe?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Compliance Manager - CMP & GRC](https://www.bellavego.com/jobs/cboe-compliance-manager-cmp-grc-9215928?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 8+ yrs | $122K-$157K | Dec 23 | [Apply](https://www.bellavego.com/jobs/cboe-compliance-manager-cmp-grc-9215928?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Riveron](https://www.bellavego.com/firms/riveron?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Director, Labor and Employment Counsel](https://www.bellavego.com/jobs/riveron-director-labor-and-employment-counsel-d8643e9?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 8+ yrs |  | Dec 22 | [Apply](https://www.bellavego.com/jobs/riveron-director-labor-and-employment-counsel-d8643e9?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
@@ -192,14 +194,6 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Chicago - Real Estate - Junior - Associate](https://www.bellavego.com/jobs/skadden-chicago-real-estate-junior-associate-b7a96a8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 2+ yrs (est.) | $225K-$235K | Aug 13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-junior-associate-b7a96a8?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Chicago - Real Estate - Mid to Senior-Level - Associate or Counsel](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 3+ yrs (est.) | $310K-$455K | Aug 13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [2027 Summer Associate](https://www.bellavego.com/jobs/gordon-rees-2027-summer-associate-cb603ff?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 2L |  | Aug 4 | [Apply](https://www.bellavego.com/jobs/gordon-rees-2027-summer-associate-cb603ff?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
-
-## New in the last 3 days (1)
-
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
-
-| Role | Location | Link |
-|---|---|---|
-| Summer Legal Internship | Chicago, IL | [Opens Dec 29](https://www.bellavego.com/internships/2027-summer/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=6685fd6&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 
 ## How to read this list
 
