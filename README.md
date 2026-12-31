@@ -4,6 +4,8 @@ Legal roles in Chicago: law firm associates, paralegals, legal assistants and in
 
 **153 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
 **Newest free jobs**
@@ -14,7 +16,7 @@ Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (5)](#ne
 - [Director, Labor and Employment Counsel](https://www.bellavego.com/jobs/riveron-director-labor-and-employment-counsel-d8643e9?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-free) · Riveron · Chicago, IL · posted Dec 22
 - [Sr. Counsel, Commercial (Healthcare & Life Sciences)](https://www.bellavego.com/jobs/databricks-sr-counsel-commercial-healthcare-life-sciences-e9ec125?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-free) · Databricks · Chicago, IL +6 · posted Dec 22
 
-**Members can open 5 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). 7-day trial, card needed, then $17 a month.
+**A free account opens 5 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). Sign in with Google, no card.
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -197,15 +199,15 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (5)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Litigation Paralegal | Chicago, IL | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=7a23e70&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
-| Transaction Assistant - Private Equity | Chicago, IL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=86354d0&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
-| AML Financial Crimes Associate | Chicago, IL | 2+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=120fa4a&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
-| Litigation Paralegal | Chicago, IL | 2+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=b9c9b57&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
-| Paralegal (Mass Tort) | Chicago, IL | 2+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=e5adbba&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+| Litigation Paralegal | Chicago, IL | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=7a23e70&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+| Transaction Assistant - Private Equity | Chicago, IL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=86354d0&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+| AML Financial Crimes Associate | Chicago, IL | 2+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=120fa4a&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+| Litigation Paralegal | Chicago, IL | 2+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b9c9b57&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+| Paralegal (Mass Tort) | Chicago, IL | 2+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=e5adbba&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -219,7 +221,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
