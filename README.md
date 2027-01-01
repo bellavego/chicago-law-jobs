@@ -4,7 +4,7 @@ Attorney jobs, paralegal jobs and in-house counsel jobs in Chicago.
 
 **156 jobs free to read.** Updated January 1, 2027, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 6 newest roles here now ([titles](#new-in-the-last-3-days-6)).
 
 **Posted since Dec 22: 14 jobs**
 
@@ -26,7 +26,7 @@ Attorney jobs, paralegal jobs and in-house counsel jobs in Chicago.
 - **Feb 25** · [Lead, US AML Advisory and Emerging Risks](https://www.bellavego.com/jobs/bmo-capital-markets-lead-us-aml-advisory-and-emerging-risks-cf75e61?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.top-closing) · BMO Capital Markets · Chicago, IL · $75K-$160K a year
 - [More closing dates](#more-closing-dates)
 
-Jump to: [New in the last 3 days (4)](#new-in-the-last-3-days-4)
+Jump to: [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -201,12 +201,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [Chicago - Real Estate - Mid to Senior-Level - Associate or Counsel](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 3+ yrs (est.) | $310K-$455K | Aug 13 | [Apply](https://www.bellavego.com/jobs/skadden-chicago-real-estate-mid-to-senior-level-associate-or-counsel-d803b99?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.firm) | [2027 Summer Associate](https://www.bellavego.com/jobs/gordon-rees-2027-summer-associate-cb603ff?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.role) | Chicago, IL | 2L |  | Aug 4 | [Apply](https://www.bellavego.com/jobs/gordon-rees-2027-summer-associate-cb603ff?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.apply) |
 
-## New in the last 3 days (4)
+## New in the last 3 days (6)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
+| Real Estate Associate (Chicago) | Chicago, IL | 3+ yrs | [Opens Jan 4](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a1255f4&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+| Real Estate Attorney - Chicago, IL | Chicago, IL | 5+ yrs | [Opens Jan 4](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ed63093&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 | Litigation Paralegal | Chicago, IL | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=7a23e70&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 | Transaction Assistant - Private Equity | Chicago, IL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=86354d0&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 | Litigation Docket and Court Services Specialist | Chicago, IL | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=526661e&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
@@ -214,7 +216,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**166 open postings from 78 employers on our board** (160 different jobs; some are posted once per office).
+**168 open postings from 80 employers on our board** (162 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan and Morgan (14), DLA Piper (13), Benesch (5), Lewis Brisbois (5), Skadden (5), BMO Capital Markets (4). 106 postings state pay and 6 state a closing date.
 
