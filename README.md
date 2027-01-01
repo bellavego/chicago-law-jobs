@@ -27,12 +27,6 @@ Jump to: [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
-**166 open postings from 78 employers on our board** (160 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan and Morgan (14), DLA Piper (13), Benesch (5), Lewis Brisbois (5), Skadden (5), BMO Capital Markets (4). 103 postings state pay and 6 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/chicago-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -212,6 +206,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Litigation Docket and Court Services Specialist | Chicago, IL | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=526661e&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 | Litigation Paralegal - Mass Tort & Complex Litigatuion | Chicago, IL | 3+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=f47dc30&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
 | AML Financial Crimes Associate | Chicago, IL | 2+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=120fa4a&utm_source=github&utm_medium=list&utm_campaign=chicago-law-jobs&utm_content=chicago-law-jobs.locked-trial) |
+
+## This list in numbers
+
+**166 open postings from 78 employers on our board** (160 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan and Morgan (14), DLA Piper (13), Benesch (5), Lewis Brisbois (5), Skadden (5), BMO Capital Markets (4). 103 postings state pay and 6 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/chicago-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
